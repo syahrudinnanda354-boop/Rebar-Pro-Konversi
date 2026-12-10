@@ -1,0 +1,8 @@
+{
+  "appId": "com.rebarpro.sni",
+  "appName": "RebarPro SNI",
+  "webDir": "www",
+  "android": {
+    "backgroundColor": "#0f172a"
+  }
+}
